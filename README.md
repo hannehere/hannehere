@@ -7,7 +7,7 @@ From model research to quantization, compilation and on-device deployment.
 
 📍 Da Nang, Vietnam &nbsp;·&nbsp; 🎓 AI @ FPT University (2027) &nbsp;·&nbsp; 🔬 Head of Research, ITSC Club
 
-[![Email](https://img.shields.io/badge/Email-hannenoname@gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:hannenoname@gmail.com)
+[![Email](https://img.shields.io/badge/Email-hannenoname@gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:hannenoname@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hanne%20Huynh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hanne-huynh-046102377/)
 
 </div>
 
