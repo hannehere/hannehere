@@ -3,6 +3,7 @@
 # Hanne &nbsp;·&nbsp; AI / Embedded R&D Engineer
 
 **Building computer vision that runs where the data is born — on the edge.**
+
 From model research to quantization, compilation and on-device deployment.
 
 📍 Da Nang, Vietnam &nbsp;·&nbsp; 🎓 AI @ FPT University (2027) &nbsp;·&nbsp; 🔬 Head of Research, ITSC Club
